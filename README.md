@@ -37,3 +37,5 @@ This runs, in order: the dimension sweep, the main hidden-source attack on
 convection–diffusion and heat, the ablations (attacker settings, coverage sweep,
 RAR repair), the diverse-equation and settings-ball triggers, and finally figure
 generation. Progress is printed stage by stage.
+
+Full Retrain takes around ~11 hr
